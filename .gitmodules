@@ -1,0 +1,3 @@
+[submodule "third_party/turbodiffusion"]
+	path = third_party/turbodiffusion
+	url = https://github.com/klm4416/TurboDiffusion.git
